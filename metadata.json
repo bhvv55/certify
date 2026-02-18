@@ -1,0 +1,8 @@
+
+{
+  "name": "certifyAI",
+  "description": "Production-grade certificate verification with Weighted Forensic Fusion.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
